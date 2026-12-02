@@ -20,6 +20,7 @@
 ## 🔧 Developer & Technical Tool Finders
 
 * [DevHunt](https://devhunt.org) – Community-based discovery of developer tools including AI.
+* [Botstest](https://botstest.com/) – Discover robotics and embodied AI development tools, datasets, robot models, and learning paths.
 * [LangChainHub](https://www.langchainhub.com) – Explore components and tools for LangChain-based apps.
 * [GitHub Trending](https://github.com/trending) – Find trending open-source AI repositories.
 
