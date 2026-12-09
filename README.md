@@ -14,6 +14,7 @@
 * [AI Scout](https://aiscout.tools) – Discover trending and new AI tools.
 * [Insidr.ai](https://insidr.ai) – AI tools directory with reviews and recommendations.
 * [AI Valley](https://aivalley.ai) – Community-curated AI tools and resources.
+* [TechGenerous](https://techgenerous.com) – Free alternatives to paid AI tools, with each free tier checked against the vendor's page.
 
 ---
 
