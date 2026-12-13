@@ -12,6 +12,7 @@
 * [AI Dir](https://aidir.wiki) - First AI Directory of the world!
 * [uNeed](https://uneed.best) – User-curated list of useful AI tools.
 * [AI Scout](https://aiscout.tools) – Discover trending and new AI tools.
+* [AI Tool Compass](https://aitoolcompass.net) – Independent AI tools directory with sourced, dated pricing, free-plan and API facts, and an open CC BY 4.0 dataset.
 * [Insidr.ai](https://insidr.ai) – AI tools directory with reviews and recommendations.
 * [AI Valley](https://aivalley.ai) – Community-curated AI tools and resources.
 
