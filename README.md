@@ -14,6 +14,7 @@
 * [AI Scout](https://aiscout.tools) – Discover trending and new AI tools.
 * [Insidr.ai](https://insidr.ai) – AI tools directory with reviews and recommendations.
 * [AI Valley](https://aivalley.ai) – Community-curated AI tools and resources.
+* [Kerox](https://kerox.ai) – Generate AI images and videos (Seedance, Seedream, Wan) and call LLMs via API; pay-as-you-go, no subscription.
 
 ---
 
