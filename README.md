@@ -14,6 +14,7 @@
 * [AI Scout](https://aiscout.tools) – Discover trending and new AI tools.
 * [Insidr.ai](https://insidr.ai) – AI tools directory with reviews and recommendations.
 * [AI Valley](https://aivalley.ai) – Community-curated AI tools and resources.
+* [Stepthrough](https://learn.ynteractive.com/content/ai-tools) – Free, reviewed AI tools directory (2,400+ tools) with hands-on lessons.
 
 ---
 
