@@ -14,6 +14,7 @@
 * [AI Scout](https://aiscout.tools) – Discover trending and new AI tools.
 * [Insidr.ai](https://insidr.ai) – AI tools directory with reviews and recommendations.
 * [AI Valley](https://aivalley.ai) – Community-curated AI tools and resources.
+* [twenty47tools](https://www.twenty47tools.com/) – A curated directory of more than 2,250 AI tools, organized by skill and use case across audio, code, data, image, text and video.
 
 ---
 
